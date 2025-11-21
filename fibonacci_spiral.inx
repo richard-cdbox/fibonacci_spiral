@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Fibonacci spiral</name>
+  <id>fibonacci.spiral</id>
+
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Render"/>
+    </effects-menu>
+  </effect>
+    <script>
+      <command interpreter="python" location="inx">fibonacci_spiral.py</command>
+    </script>
+
+
+  <!-- Units -->
+  <param name="unit" type="enum" _gui-text="Unit:">
+    <item value="cm">Centimeters</item>
+    <item value="in">Inches</item>
+    <item value="pt">Points</item>
+    <item value="pc">Picas</item>
+    <item value="mm">Millimeters</item>
+    <item value="px">Pixels</item>
+  </param>
+
+  <!-- Fibonacci unit size (e.g. 10 mm) -->
+  <param name="unit_size" type="float" min="0.1" max="10.0" appearance="full" _gui-text="Fibonacci unit size:">10.0</param>
+
+  <!-- Arc stroke width -->
+  <param name="stroke_width" type="float" min="0.01" max="10.0" appearance="full" _gui-text="Arc stroke width:">1</param>
+
+  <!-- Draw squares or arcs -->
+  <param name="draw_squares_arcs" type="optiongroup" appearance="radio" gui-text="Draw:">
+     <option value="1" default="true">Both</option>
+     <option value="2">Only squares</option>
+     <option value="3">Only arcs</option>
+  </param>
+
+
+
+</inkscape-extension>
